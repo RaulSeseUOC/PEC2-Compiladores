@@ -1,0 +1,48 @@
+import java_cup.runtime.*;
+import java.io.*;
+
+parser code {:
+
+    // --- COMPILERS -- UNIVERSITAT OBERTA DE CATALUNYA
+    // --- Activity 2 - Syntactic analysis analysis
+    //
+    // STUDENT FULL NAME:
+    // UOC USERNAME:
+    // COURSE INSTRUCTOR:
+
+    // Add any attributes to the parser (if you need them) here
+
+
+    // Add any code that you would like to execute before the parser begins
+    // Here you can initialize any variables you require
+    // There is no need to modify this funcion if you don't need it!
+    public static void initParser() {
+
+    }
+
+    // Add any code that you would like to execute after the parser ends
+    // There is no need to modify this function if you don't need it!
+    public static void endParser() {
+
+
+    }
+
+
+:}
+
+terminal BOSS, DATA, STATE, ACTION, GOTO, CHANCE, IF, TRUE, FALSE;
+terminal EQUALS, NOT_EQUALS, LESS_THAN, MORE_THAN, LESS_EQ_THAN, MORE_EQ_THAN;
+terminal SUM, MINUS, TIMES, DIV, AND, OR, NOT;
+terminal OPEN_KEY, CLOSE_KEY, OPEN_PAREN, CLOSE_PAREN, COMMA, SEMICOLON, ARROW;
+
+terminal String  IDENT;
+terminal Integer INT_LITERAL;
+terminal Integer PERCENT_LITERAL;
+terminal Double  FLOAT_LITERAL;
+terminal String  STRING_LITERAL;
+
+non terminal enemy_list;    
+
+enemy_list ::=
+  ;
+

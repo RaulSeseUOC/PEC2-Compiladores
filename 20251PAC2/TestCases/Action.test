@@ -1,0 +1,12 @@
+BOSS_DECL$example1_no_actions
+VAR_DECL$var1
+BOSS_DECL$example2_one_action
+VAR_DECL$var1
+VAR_DECL$var2
+ACTION_DECL$do_something
+BOSS_DECL$example2_multiple_actions
+VAR_DECL$var1
+VAR_DECL$var2
+ACTION_DECL$do_one_thing
+ACTION_DECL$do_another
+ACTION_DECL$yet_another

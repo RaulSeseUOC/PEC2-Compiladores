@@ -1,0 +1,17 @@
+BOSS_DECL$vulture
+VAR_DECL$hitpoints
+VAR_DECL$attack
+VAR_DECL$defense
+VAR_DECL$speed
+VAR_DECL$range
+VAR_DECL$cooldown
+VAR_DECL$shield
+STATE_DECL$default
+CHANCE$20
+CHANCE$80
+OPERATOR$<
+STATE_DECL$wounded
+CHANCE$10
+CHANCE$80
+CHANCE$10
+ACTION_DECL$dodge

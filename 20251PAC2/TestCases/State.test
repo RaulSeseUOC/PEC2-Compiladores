@@ -1,0 +1,16 @@
+BOSS_DECL$enemy1_no_states
+VAR_DECL$var1
+VAR_DECL$var2
+BOSS_DECL$enemy2_one_state
+VAR_DECL$var1
+STATE_DECL$default
+CHANCE$10
+CHANCE$90
+OPERATOR$=
+BOSS_DECL$enemy3_two_state
+VAR_DECL$var1
+VAR_DECL$var2
+STATE_DECL$test1
+CHANCE$0
+STATE_DECL$test2
+CHANCE$1
